@@ -24,5 +24,4 @@ logs
 !.env.example
 
 # Custom ignores
-README.md
 
